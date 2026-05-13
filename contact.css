@@ -1,0 +1,179 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0d1117;
+  color: #e0e0e0;
+  --primary: #00ff41;
+  --accent-cyan: #00ffff;
+  --accent-red: #ff1744;
+  --accent-blue: #0088ff;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0d1117 0%, #0a0e27 100%);
+}
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 32px;
+}
+.site-logo {
+  font-weight: 800;
+  color: #00ff41;
+  text-decoration: none;
+  font-size: 1.1rem;
+  text-shadow: 0 0 10px rgba(0, 255, 65, 0.3);
+}
+.page-nav {
+  display: flex;
+  gap: 18px;
+}
+.page-nav a {
+  color: #4b5563;
+  text-decoration: none;
+  font-weight: 600;
+}
+.page-nav a.active,
+.page-nav a:hover {
+  color: #4338ca;
+}
+.page-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px 48px;
+}
+.section {
+  background: rgba(15, 20, 40, 0.95);
+  border-radius: 28px;
+  padding: 34px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.3);
+  margin-top: 24px;
+  border: 1px solid rgba(0, 136, 255, 0.1);
+}
+.eyebrow {
+  margin: 0 0 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #00ff41;
+  font-weight: 700;
+}
+.section h1,
+.section h2 {
+  margin: 0 0 18px;
+}
+.section p {
+  color: #c9d1d9;
+  line-height: 1.75;
+}
+.contact-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+  margin-top: 28px;
+  margin-bottom: 20px;
+}
+.contact-card {
+  background: rgba(15, 20, 40, 0.95);
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(0, 255, 65, 0.2);
+}
+.contact-card h2 {
+  margin-top: 0;
+}
+.contact-card p {
+  color: #475569;
+  margin: 14px 0 0;
+}
+.contact-card a {
+  color: #4338ca;
+  text-decoration: none;
+}
+.copy-button {
+  margin-top: 16px;
+  border: 2px solid #00ff41;
+  border-radius: 999px;
+  background: transparent;
+  padding: 12px 18px;
+  color: #00ff41;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.copy-button:hover {
+  background: rgba(0, 255, 65, 0.1);
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.3);
+}
+.copy-status {
+  display: block;
+  margin-top: 10px;
+  color: #00ff41;
+  font-weight: 600;
+}
+.contact-form {
+  display: grid;
+  gap: 18px;
+}
+.contact-form label {
+  display: grid;
+  gap: 8px;
+  color: #c9d1d9;
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 255, 65, 0.2);
+  padding: 14px 16px;
+  font: inherit;
+  background: rgba(15, 20, 40, 0.8);
+  color: #e0e0e0;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #00ff41;
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.2);
+}
+.contact-form button {
+  width: fit-content;
+  border: none;
+  border-radius: 999px;
+  padding: 14px 24px;
+  background: #00ff41;
+  color: #0d1117;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.contact-form button:hover {
+  background: #00ffff;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (max-width: 640px) {
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .page-nav {
+    flex-wrap: wrap;
+  }
+}
